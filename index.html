@@ -1,13 +1,13 @@
 <!DOCTYPE html>
 <html lang="tr">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Telefoncu: Esnaf Simülatörü Resmi Gizlilik Politikası / Official Privacy Policy">
-    <link rel="icon" type="image/png" href="app_icon.png">
-    <link rel="apple-touch-icon" href="app_icon.png">
-    <title>Gizlilik Politikası • Telefoncu: Esnaf Simülatörü</title>
-    <style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Telefoncu: Esnaf Simülatörü / Phone Shop: Tycoon Simulator — Gizlilik Politikası / Privacy Policy">
+<link rel="icon" type="image/png" href="app_icon.png">
+<link rel="apple-touch-icon" href="app_icon.png">
+<title>Gizlilik Politikası • Telefoncu: Esnaf Simülatörü</title>
+<style>
         :root {
             --bg: #f1f5f9;
             --surface: #ffffff;
@@ -344,11 +344,6 @@
             color: var(--text-secondary);
         }
 
-        .lang-en { display: none; }
-        body.en .lang-tr { display: none; }
-        body.en .lang-en { display: block; }
-        body.en span.lang-en, body.en a.lang-en { display: inline; }
-        body.en li.lang-en { display: list-item; }
 
         @media (max-width: 640px) {
             body { padding: 16px 12px 36px; }
@@ -358,240 +353,347 @@
             h1 { font-size: 1.55rem; }
             .topbar { flex-wrap: wrap; }
         }
-    </style>
+
+/* --- v1.1 eklemeleri --- */
+ul.names { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 8px; }
+ul.names li { margin: 0; background: var(--surface-alt); border: 1px solid var(--border); border-radius: 10px; padding: 8px 12px; color: var(--text-primary); font-weight: 600; font-size: 0.92rem; }
+ul.names .flag { display: inline-block; min-width: 30px; font-size: 0.72rem; font-weight: 700; color: var(--accent); background: var(--accent-soft); border-radius: 6px; padding: 1px 6px; margin-right: 8px; text-align: center; }
+.lang-btn { padding: 6px 10px; }
+@media (max-width: 640px) {
+    .lang-switch { width: 100%; justify-content: space-between; }
+    .lang-btn { flex: 1; }
+}
+
+[data-l] { display: none; }
+body.lang-tr [data-l=tr] { display: revert; }
+body.lang-en [data-l=en] { display: revert; }
+body.lang-fr [data-l=fr] { display: revert; }
+body.lang-de [data-l=de] { display: revert; }
+body.lang-es [data-l=es] { display: revert; }
+</style>
 </head>
-<body>
-    <div class="wrapper">
-        <div class="topbar">
-            <div class="brand">
-                <img src="app_icon.png" alt="Telefoncu: Esnaf Simülatörü" class="brand-icon">
-                <span>Telefoncu: Esnaf Simülatörü</span>
-            </div>
-            <div class="lang-switch" role="group" aria-label="Language Switcher">
-                <button type="button" class="lang-btn active" id="btn-tr" onclick="setLang('tr')">TR</button>
-                <button type="button" class="lang-btn" id="btn-en" onclick="setLang('en')">EN</button>
-            </div>
+<body class="lang-tr">
+<div class="wrapper">
+  <div class="topbar">
+    <div class="brand">
+      <img src="app_icon.png" alt="" class="brand-icon">
+      <span data-l="tr" lang="tr">Telefoncu: Esnaf Simülatörü</span><span data-l="en" lang="en">Phone Shop: Tycoon Simulator</span><span data-l="fr" lang="fr">Mon Petit Magasin Mobile</span><span data-l="de" lang="de">Mein Kleiner Handyladen</span><span data-l="es" lang="es">Mi Pequeña Tienda de Móviles</span>
+    </div>
+    <div class="lang-switch" role="group" aria-label="Language">
+<button type="button" class="lang-btn" data-set="tr" aria-label="Türkçe">TR</button>
+<button type="button" class="lang-btn" data-set="en" aria-label="English">EN</button>
+<button type="button" class="lang-btn" data-set="fr" aria-label="Français">FR</button>
+<button type="button" class="lang-btn" data-set="de" aria-label="Deutsch">DE</button>
+<button type="button" class="lang-btn" data-set="es" aria-label="Español">ES</button>
+    </div>
+  </div>
+
+  <main class="card">
+    <div class="doc-header">
+      <img src="app_icon.png" alt="" class="hero-icon">
+      <div>
+        <div class="badge-row">
+          <div class="pill"><span data-l="tr" lang="tr">Son Güncelleme: 8 Aralık 2026</span><span data-l="en" lang="en">Last Updated: December 8, 2026</span><span data-l="fr" lang="fr">Dernière mise à jour : 8 décembre 2026</span><span data-l="de" lang="de">Zuletzt aktualisiert: 8. Dezember 2026</span><span data-l="es" lang="es">Última actualización: 8 de diciembre de 2026</span></div>
+          <div class="pill-age"><span data-l="tr" lang="tr">Yaş Derecelendirmesi: 4+</span><span data-l="en" lang="en">Age Rating: 4+</span><span data-l="fr" lang="fr">Classification : 4+</span><span data-l="de" lang="de">Altersfreigabe: 4+</span><span data-l="es" lang="es">Clasificación por edad: 4+</span></div>
         </div>
-
-        <main class="card">
-            <div class="doc-header">
-                <img src="app_icon.png" alt="Telefoncu: Esnaf Simülatörü İkonu" class="hero-icon">
-                <div>
-                    <div class="badge-row">
-                        <div class="pill">
-                            <span class="lang-tr">Son Güncelleme: 13 Kasım 2026</span>
-                            <span class="lang-en">Last Updated: November 13, 2026</span>
-                        </div>
-                        <div class="pill-age">
-                            <span class="lang-tr">Yaş Derecelendirmesi: 4+</span>
-                            <span class="lang-en">Age Rating: 4+</span>
-                        </div>
-                    </div>
-                    <h1 class="lang-tr">Gizlilik Politikası</h1>
-                    <h1 class="lang-en">Privacy Policy</h1>
-                    <p class="subtitle lang-tr">
-                        <strong>Telefoncu: Esnaf Simülatörü</strong> mobil uygulamasını kullanırken verilerinizin nasıl korunduğunu, işlendiğini ve kontrol edildiğini şeffaf biçimde açıklar.
-                    </p>
-                    <p class="subtitle lang-en">
-                        This Privacy Policy transparently explains how your data is protected, processed, and controlled when using the <strong>Telefoncu: Esnaf Simülatörü</strong> mobile application.
-                    </p>
-                </div>
-            </div>
-
-            <nav class="toc" aria-label="İçindekiler">
-                <div class="toc-title lang-tr">Hızlı Erişim</div>
-                <div class="toc-title lang-en">Quick Navigation</div>
-                <ul class="toc-grid">
-                    <li><a href="#sec-1"><span class="lang-tr">1. Toplanan Veriler ve Yerel Kayıt</span><span class="lang-en">1. Data Collection & Local Storage</span></a></li>
-                    <li><a href="#sec-2"><span class="lang-tr">2. Reklamlar ve Üçüncü Taraflar</span><span class="lang-en">2. Advertising & Third Parties</span></a></li>
-                    <li><a href="#sec-3"><span class="lang-tr">3. Veri Güvenliği ve Silme Hakları</span><span class="lang-en">3. Data Security & Deletion Rights</span></a></li>
-                    <li><a href="#sec-4"><span class="lang-tr">4. Yaş Uygunluğu ve Genç Kullanıcı Gizliliği (4+)</span><span class="lang-en">4. Age Appropriateness & Younger Users (4+)</span></a></li>
-                    <li><a href="#sec-5"><span class="lang-tr">5. Politika Güncellemeleri</span><span class="lang-en">5. Policy Updates</span></a></li>
-                    <li><a href="#sec-6"><span class="lang-tr">6. Destek ve İletişim</span><span class="lang-en">6. Support & Contact</span></a></li>
-                </ul>
-            </nav>
-
-            <!-- SECTION 1 -->
-            <section id="sec-1">
-                <h2>
-                    <span class="sec-num">1</span>
-                    <span class="lang-tr">Toplanan Veriler ve Yerel Depolama</span>
-                    <span class="lang-en">Data Collection and Local Storage</span>
-                </h2>
-                <p class="lang-tr">
-                    <strong>Telefoncu: Esnaf Simülatörü</strong> ("Uygulama"); adınız, soyadınız, telefon numaranız, e-posta adresiniz veya kesin konum veriniz gibi doğrudan kişisel kimlik bilgilerini <strong>toplamaz, işlemez ve harici sunucularda depolamaz</strong>.
-                </p>
-                <p class="lang-en">
-                    <strong>Telefoncu: Esnaf Simülatörü</strong> ("Application") does <strong>not collect, process, or store on external servers</strong> any directly identifiable personal information such as your name, phone number, email address, or precise location data.
-                </p>
-                <ul>
-                    <li class="lang-tr"><strong>Yerel Oyun İlerlemesi:</strong> Oyun içi bakiyeniz, dükkân seviyeniz, envanteriniz, tamir geçmişiniz ve uygulama ayarlarınız yalnızca kendi cihazınızın yerel depolama alanında tutulur.</li>
-                    <li class="lang-en"><strong>Local Game Progress:</strong> Your in-game balance, shop level, inventory, repair logs, and settings are stored exclusively on your device's local storage.</li>
-                    <li class="lang-tr"><strong>Hesap veya Kayıt Gerektirmez:</strong> Uygulamayı oynamak için üyelik oluşturmanız, şifre belirlemeniz veya herhangi bir sosyal medya hesabıyla giriş yapmanız gerekmez.</li>
-                    <li class="lang-en"><strong>No Account or Sign-In Required:</strong> You do not need to register, create a password, or sign in with any social media account to play the Application.</li>
-                </ul>
-            </section>
-
-            <!-- SECTION 2 -->
-            <section id="sec-2">
-                <h2>
-                    <span class="sec-num">2</span>
-                    <span class="lang-tr">Reklam Hizmetleri ve Üçüncü Taraflar (Google AdMob)</span>
-                    <span class="lang-en">Advertising Services and Third Parties (Google AdMob)</span>
-                </h2>
-                <p class="lang-tr">
-                    Uygulama, ücretsiz olarak sunulabilmek amacıyla <strong>Google AdMob</strong> reklam altyapısını kullanır. Google AdMob; isteğe bağlı ödüllü reklamların gösterimi, sıklık kontrolü, hata analizi ve performans ölçümü için kullanıcı kimliğine bağlanmayan standart teknik sinyalleri işleyebilir:
-                </p>
-                <p class="lang-en">
-                    To remain free to play, the Application uses <strong>Google AdMob</strong> advertising services. Google AdMob may process standard technical signals—not linked to your personal identity—for optional rewarded ad delivery, frequency capping, crash diagnostics, and performance measurement:
-                </p>
-                <ul>
-                    <li class="lang-tr"><strong>Cihaz Kimliği (Device ID):</strong> Reklam tanımlayıcıları (iOS cihazlarda yalnızca açık izin verilmesi halinde IDFA)</li>
-                    <li class="lang-en"><strong>Device Identifiers:</strong> Advertising identifiers (IDFA on iOS devices only if explicitly permitted)</li>
-                    <li class="lang-tr"><strong>Reklam ve Ürün Etkileşimi:</strong> Reklam görüntüleme, tıklama ve uygulama içi temel etkileşim sinyalleri</li>
-                    <li class="lang-en"><strong>Advertising & Product Interaction:</strong> Ad impressions, clicks, and basic in-app interaction signals</li>
-                    <li class="lang-tr"><strong>Tanılama (Diagnostics):</strong> Uygulama kararlılığını artırmak için toplanan anonim çökme (crash) ve performans verileri</li>
-                    <li class="lang-en"><strong>Diagnostics:</strong> Anonymous crash and performance logs collected to improve application stability</li>
-                    <li class="lang-tr"><strong>Temel Cihaz ve Ağ Bilgileri:</strong> Cihaz modeli, işletim sistemi sürümü, dil tercihi ve IP tabanlı genel ülke/bölge bilgisi</li>
-                    <li class="lang-en"><strong>Basic Device & Network Info:</strong> Device model, OS version, language preference, and approximate IP-based country/region</li>
-                </ul>
-                <div class="info-callout lang-tr">
-                    <strong>Apple App Tracking Transparency (ATT):</strong> iOS cihazlarda reklam tanımlayıcısına (IDFA) yalnızca uygulama açılışında gösterilen Apple izin penceresinden açıkça onay vermeniz halinde erişilir. İzin vermeseniz dahi bağlamsal (kişiselleştirilmemiş) reklamlar sunulur ve oyunu tüm özellikleriyle oynamaya devam edebilirsiniz.
-                </div>
-                <div class="info-callout lang-en">
-                    <strong>Apple App Tracking Transparency (ATT):</strong> On iOS devices, the advertising identifier (IDFA) is accessed only if you explicitly grant permission via the Apple tracking prompt. Even if you decline tracking, non-personalized contextual ads are served and you can continue playing the game with all features.
-                </div>
-                <p class="lang-tr">
-                    Google'ın verileri nasıl işlediği hakkında ayrıntılı bilgi için: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Gizlilik Politikası →</a>
-                </p>
-                <p class="lang-en">
-                    For detailed information on how Google processes data, please visit: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy →</a>
-                </p>
-            </section>
-
-            <!-- SECTION 3 -->
-            <section id="sec-3">
-                <h2>
-                    <span class="sec-num">3</span>
-                    <span class="lang-tr">Veri Güvenliği ve Silme Haklarınız</span>
-                    <span class="lang-en">Data Security and Your Deletion Rights</span>
-                </h2>
-                <p class="lang-tr">
-                    Oyun verileriniz herhangi bir harici sunucuda veya bulut veritabanında tutulmadığından tüm verilerinizin kontrolü doğrudan cihazınızda ve sizdedir:
-                </p>
-                <p class="lang-en">
-                    Because your game data is not stored on any external server or cloud database, you maintain complete control over your data directly on your device:
-                </p>
-                <ul>
-                    <li class="lang-tr"><strong>Tam Veri Silme:</strong> Uygulamayı cihazınızdan kaldırdığınızda cihazınızda saklanan tüm yerel oyun ilerlemesi ve ayarlar kalıcı olarak silinir.</li>
-                    <li class="lang-en"><strong>Complete Data Deletion:</strong> Uninstalling the Application from your device permanently deletes all locally stored game progress and settings.</li>
-                    <li class="lang-tr"><strong>Reklam Tercihlerini Yönetme:</strong> Cihazınızın <strong>Ayarlar > Gizlilik ve Güvenlik > Takip</strong> menüsünden takip iznini dilediğiniz zaman geri çekebilir veya reklam tanımlayıcınızı sıfırlayabilirsiniz.</li>
-                    <li class="lang-en"><strong>Managing Ad Preferences:</strong> You can revoke tracking permission or reset your advertising identifier anytime via <strong>Settings > Privacy & Security > Tracking</strong> on your device.</li>
-                </ul>
-            </section>
-
-            <!-- SECTION 4 -->
-            <section id="sec-4">
-                <h2>
-                    <span class="sec-num">4</span>
-                    <span class="lang-tr">Yaş Uygunluğu ve Genç Kullanıcı Gizliliği (4+)</span>
-                    <span class="lang-en">Age Appropriateness and Younger Users' Privacy (4+)</span>
-                </h2>
-                <p class="lang-tr">
-                    <strong>Telefoncu: Esnaf Simülatörü</strong>, App Store derecelendirme standartlarına uygun olarak <strong>4+ yaş</strong> genel kitle kategorisinde sunulmaktadır. Uygulama içerisinde sakıncalı içerik, şiddet, kumar veya kişisel bilgi toplama mekanizması bulunmaz.
-                </p>
-                <p class="lang-en">
-                    <strong>Telefoncu: Esnaf Simülatörü</strong> is rated <strong>4+</strong> for general audiences in accordance with App Store rating guidelines. The Application contains no objectionable content, violence, gambling, or personal data collection mechanisms.
-                </p>
-                <ul>
-                    <li class="lang-tr"><strong>Sıfır Kişisel Veri Toplama:</strong> Çocuklar dahil hiçbir kullanıcıdan ad, e-posta, konum veya kimlik bilgisi talep edilmez ve toplanmaz.</li>
-                    <li class="lang-en"><strong>Zero Personal Data Collection:</strong> No name, email, location, or personally identifiable information is requested or collected from any user, including children.</li>
-                    <li class="lang-tr"><strong>Yaşa Uygun Reklam Politikası:</strong> Gösterilen reklamlar genel kitle ve yaşa uygunluk standartları (COPPA ve ilgili çocuk gizliliği düzenlemeleri) çerçevesinde filtreli olarak sunulur.</li>
-                    <li class="lang-en"><strong>Age-Appropriate Ad Delivery:</strong> Ads served within the Application adhere to general audience and child-safety compliance standards (including COPPA and applicable youth privacy regulations).</li>
-                </ul>
-            </section>
-
-            <!-- SECTION 5 -->
-            <section id="sec-5">
-                <h2>
-                    <span class="sec-num">5</span>
-                    <span class="lang-tr">Politika Güncellemeleri</span>
-                    <span class="lang-en">Policy Updates</span>
-                </h2>
-                <p class="lang-tr">
-                    Bu Gizlilik Politikası, yasal düzenlemeler, mağaza gereksinimleri veya uygulamaya eklenen yeni özellikler doğrultusunda zaman zaman güncellenebilir. Yapılan değişiklikler bu sayfada yayınlandığı andan itibaren geçerlilik kazanır.
-                </p>
-                <p class="lang-en">
-                    This Privacy Policy may be updated periodically in accordance with legal requirements, store guidelines, or new features added to the Application. Any changes become effective immediately upon publication on this page.
-                </p>
-            </section>
-
-            <!-- SECTION 6 -->
-            <section id="sec-6" style="margin-bottom: 0;">
-                <h2>
-                    <span class="sec-num">6</span>
-                    <span class="lang-tr">Destek ve İletişim</span>
-                    <span class="lang-en">Support and Contact</span>
-                </h2>
-                <p class="lang-tr">
-                    Gizlilik politikamız, veri haklarınız veya uygulama deneyiminizle ilgili her türlü soru, geri bildirim ve destek talebiniz için uygulama içi destek menüsünü veya App Store destek kanallarını kullanabilirsiniz:
-                </p>
-                <p class="lang-en">
-                    For any questions, data privacy inquiries, feedback, or support requests regarding this Privacy Policy or your app experience, please use the in-app support menu or official App Store support channels:
-                </p>
-                <div class="support-card">
-                    <div class="support-item">
-                        <div class="support-label lang-tr">Uygulama</div>
-                        <div class="support-label lang-en">Application</div>
-                        <strong>Telefoncu: Esnaf Simülatörü</strong>
-                    </div>
-                    <div class="support-item">
-                        <div class="support-label lang-tr">Uygulama İçi Destek</div>
-                        <div class="support-label lang-en">In-App Support</div>
-                        <strong class="lang-tr">Ayarlar > Hata Bildir</strong>
-                        <strong class="lang-en">Settings > Report a Bug</strong>
-                    </div>
-                    <div class="support-item">
-                        <div class="support-label lang-tr">Mağaza Desteği</div>
-                        <div class="support-label lang-en">Store Support</div>
-                        <strong class="lang-tr">App Store Resmi Destek</strong>
-                        <strong class="lang-en">Official App Store Support</strong>
-                    </div>
-                </div>
-            </section>
-
-            <footer>
-                <span class="lang-tr">© 2026 Telefoncu: Esnaf Simülatörü. Tüm hakları saklıdır.</span>
-                <span class="lang-en">© 2026 Telefoncu: Esnaf Simülatörü. All rights reserved.</span>
-                <span>v1.0 • App Store</span>
-            </footer>
-        </main>
+        <h1 data-l="tr" lang="tr">Gizlilik Politikası</h1>
+<h1 data-l="en" lang="en">Privacy Policy</h1>
+<h1 data-l="fr" lang="fr">Politique de confidentialité</h1>
+<h1 data-l="de" lang="de">Datenschutzerklärung</h1>
+<h1 data-l="es" lang="es">Política de privacidad</h1>
+        <p class="subtitle" data-l="tr" lang="tr"><strong>Telefoncu: Esnaf Simülatörü</strong> oyununu kullanırken hangi verilerin işlendiğini, neden işlendiğini ve bu veriler üzerinde nasıl kontrol sahibi olduğunuzu açık ve anlaşılır biçimde açıklar.</p>
+<p class="subtitle" data-l="en" lang="en">This policy clearly explains what data is processed when you play <strong>Phone Shop: Tycoon Simulator</strong>, why it is processed, and how you stay in control of it.</p>
+<p class="subtitle" data-l="fr" lang="fr">Cette politique explique clairement quelles données sont traitées lorsque vous jouez à <strong>Mon Petit Magasin Mobile</strong>, pourquoi elles le sont et comment vous en gardez le contrôle.</p>
+<p class="subtitle" data-l="de" lang="de">Diese Erklärung beschreibt verständlich, welche Daten bei der Nutzung von <strong>Mein Kleiner Handyladen</strong> verarbeitet werden, warum dies geschieht und wie Sie die Kontrolle darüber behalten.</p>
+<p class="subtitle" data-l="es" lang="es">Esta política explica de forma clara qué datos se tratan cuando juegas a <strong>Mi Pequeña Tienda de Móviles</strong>, por qué se tratan y cómo mantienes el control sobre ellos.</p>
+      </div>
     </div>
 
-    <script>
-        function setLang(lang) {
-            const trBtn = document.getElementById('btn-tr');
-            const enBtn = document.getElementById('btn-en');
-            if (lang === 'en') {
-                document.body.classList.add('en');
-                document.documentElement.lang = 'en';
-                enBtn.classList.add('active');
-                trBtn.classList.remove('active');
-            } else {
-                document.body.classList.remove('en');
-                document.documentElement.lang = 'tr';
-                trBtn.classList.add('active');
-                enBtn.classList.remove('active');
-            }
-        }
+    <nav class="toc" aria-label="Contents">
+      <div class="toc-title" data-l="tr" lang="tr">Hızlı Erişim</div>
+<div class="toc-title" data-l="en" lang="en">Quick Navigation</div>
+<div class="toc-title" data-l="fr" lang="fr">Navigation rapide</div>
+<div class="toc-title" data-l="de" lang="de">Schnellnavigation</div>
+<div class="toc-title" data-l="es" lang="es">Navegación rápida</div>
+      <ul class="toc-grid">
+<li><a href="#sec-1"><span data-l="tr" lang="tr">1. Kapsam ve Uygulama Hakkında</span><span data-l="en" lang="en">1. Scope and About the App</span><span data-l="fr" lang="fr">1. Champ d'application et présentation</span><span data-l="de" lang="de">1. Geltungsbereich und App</span><span data-l="es" lang="es">1. Ámbito y sobre la aplicación</span></a></li>
+<li><a href="#sec-2"><span data-l="tr" lang="tr">2. Cihazınızda Saklanan Veriler</span><span data-l="en" lang="en">2. Data Stored on Your Device</span><span data-l="fr" lang="fr">2. Données stockées sur votre appareil</span><span data-l="de" lang="de">2. Auf Ihrem Gerät gespeicherte Daten</span><span data-l="es" lang="es">2. Datos guardados en tu dispositivo</span></a></li>
+<li><a href="#sec-3"><span data-l="tr" lang="tr">3. Hata Bildir Formu</span><span data-l="en" lang="en">3. Bug Report Form</span><span data-l="fr" lang="fr">3. Formulaire de signalement de bug</span><span data-l="de" lang="de">3. Fehlerbericht-Formular</span><span data-l="es" lang="es">3. Formulario de informe de errores</span></a></li>
+<li><a href="#sec-4"><span data-l="tr" lang="tr">4. Reklamlar ve Üçüncü Taraflar (Google AdMob)</span><span data-l="en" lang="en">4. Advertising and Third Parties (Google AdMob)</span><span data-l="fr" lang="fr">4. Publicité et tiers (Google AdMob)</span><span data-l="de" lang="de">4. Werbung und Drittanbieter (Google AdMob)</span><span data-l="es" lang="es">4. Publicidad y terceros (Google AdMob)</span></a></li>
+<li><a href="#sec-5"><span data-l="tr" lang="tr">5. Avrupa Ekonomik Alanı, Birleşik Krallık ve İsviçre</span><span data-l="en" lang="en">5. European Economic Area, United Kingdom and Switzerland</span><span data-l="fr" lang="fr">5. Espace économique européen, Royaume-Uni et Suisse</span><span data-l="de" lang="de">5. Europäischer Wirtschaftsraum, Vereinigtes Königreich und Schweiz</span><span data-l="es" lang="es">5. Espacio Económico Europeo, Reino Unido y Suiza</span></a></li>
+<li><a href="#sec-6"><span data-l="tr" lang="tr">6. İnternet Bağlantısı</span><span data-l="en" lang="en">6. Internet Connection</span><span data-l="fr" lang="fr">6. Connexion Internet</span><span data-l="de" lang="de">6. Internetverbindung</span><span data-l="es" lang="es">6. Conexión a Internet</span></a></li>
+<li><a href="#sec-7"><span data-l="tr" lang="tr">7. Haklarınız ve Verilerin Silinmesi</span><span data-l="en" lang="en">7. Your Rights and Data Deletion</span><span data-l="fr" lang="fr">7. Vos droits et suppression des données</span><span data-l="de" lang="de">7. Ihre Rechte und Datenlöschung</span><span data-l="es" lang="es">7. Tus derechos y eliminación de datos</span></a></li>
+<li><a href="#sec-8"><span data-l="tr" lang="tr">8. Yaş Uygunluğu ve Çocukların Gizliliği</span><span data-l="en" lang="en">8. Age Suitability and Children's Privacy</span><span data-l="fr" lang="fr">8. Âge et confidentialité des enfants</span><span data-l="de" lang="de">8. Altersfreigabe und Datenschutz von Kindern</span><span data-l="es" lang="es">8. Edad recomendada y privacidad infantil</span></a></li>
+<li><a href="#sec-9"><span data-l="tr" lang="tr">9. Politika Güncellemeleri</span><span data-l="en" lang="en">9. Policy Updates</span><span data-l="fr" lang="fr">9. Mises à jour de la politique</span><span data-l="de" lang="de">9. Änderungen dieser Erklärung</span><span data-l="es" lang="es">9. Actualizaciones de la política</span></a></li>
+<li><a href="#sec-10"><span data-l="tr" lang="tr">10. Destek ve İletişim</span><span data-l="en" lang="en">10. Support and Contact</span><span data-l="fr" lang="fr">10. Assistance et contact</span><span data-l="de" lang="de">10. Support und Kontakt</span><span data-l="es" lang="es">10. Soporte y contacto</span></a></li>
+      </ul>
+    </nav>
 
-        (function initLang() {
-            const params = new URLSearchParams(window.location.search);
-            const urlLang = params.get('lang');
-            if (urlLang === 'en' || (!urlLang && !navigator.language.toLowerCase().startsWith('tr'))) {
-                setLang('en');
-            }
-        })();
-    </script>
+<section id="sec-1">
+<h2><span class="sec-num">1</span><span data-l="tr" lang="tr">Kapsam ve Uygulama Hakkında</span><span data-l="en" lang="en">Scope and About the App</span><span data-l="fr" lang="fr">Champ d'application et présentation</span><span data-l="de" lang="de">Geltungsbereich und App</span><span data-l="es" lang="es">Ámbito y sobre la aplicación</span></h2>
+<p data-l="tr" lang="tr">Bu Gizlilik Politikası, bağımsız bir geliştirici (“Geliştirici”) tarafından App Store'da yayınlanan, ikinci el telefon ticareti temalı simülasyon oyunu (“Uygulama”) için geçerlidir. Uygulama, App Store'da dile göre aşağıdaki adlarla listelenir; bu adların tamamı <strong>aynı uygulamayı</strong> ifade eder:</p>
+<p data-l="en" lang="en">This Privacy Policy applies to the second-hand phone trading simulation game (the “App”) published on the App Store by an independent developer (the “Developer”). The App is listed on the App Store under the following localized names, all of which refer to <strong>the same app</strong>:</p>
+<p data-l="fr" lang="fr">La présente politique s'applique au jeu de simulation de commerce de téléphones d'occasion (l'« Application ») publié sur l'App Store par un développeur indépendant (le « Développeur »). L'Application apparaît sur l'App Store sous les noms localisés suivants, qui désignent tous <strong>la même application</strong> :</p>
+<p data-l="de" lang="de">Diese Datenschutzerklärung gilt für das Simulationsspiel rund um den Handel mit gebrauchten Handys (die „App“), das von einem unabhängigen Entwickler (der „Entwickler“) im App Store veröffentlicht wird. Die App ist im App Store unter folgenden lokalisierten Namen gelistet, die alle <strong>dieselbe App</strong> bezeichnen:</p>
+<p data-l="es" lang="es">Esta Política de privacidad se aplica al juego de simulación de compraventa de móviles de segunda mano (la «Aplicación») publicado en la App Store por un desarrollador independiente (el «Desarrollador»). La Aplicación aparece en la App Store con los siguientes nombres localizados, que se refieren todos a <strong>la misma aplicación</strong>:</p>
+<ul class="names">
+<li><span class="flag">TR</span> Telefoncu: Esnaf Simülatörü</li>
+<li><span class="flag">EN</span> Phone Shop: Tycoon Simulator</li>
+<li><span class="flag">FR</span> Mon Petit Magasin Mobile</li>
+<li><span class="flag">DE</span> Mein Kleiner Handyladen</li>
+<li><span class="flag">ES</span> Mi Pequeña Tienda de Móviles</li>
+</ul>
+<div class="info-callout" data-l="tr" lang="tr"><strong>Kısaca:</strong> Hesap oluşturmazsınız, oyun ilerlemeniz yalnızca cihazınızda kalır ve uygulama içi satın alma yoktur. İnternet bağlantısı yalnızca reklamlar ve isteğe bağlı hata bildirimleri için kullanılır.</div>
+<div class="info-callout" data-l="en" lang="en"><strong>In short:</strong> you never create an account, your game progress stays on your device, and there are no in-app purchases. An internet connection is used only for ads and optional bug reports.</div>
+<div class="info-callout" data-l="fr" lang="fr"><strong>En bref :</strong> aucun compte n'est créé, votre progression reste sur votre appareil et il n'y a aucun achat intégré. La connexion Internet sert uniquement aux publicités et aux signalements de bugs facultatifs.</div>
+<div class="info-callout" data-l="de" lang="de"><strong>Kurz gesagt:</strong> Sie legen kein Konto an, Ihr Spielfortschritt bleibt auf Ihrem Gerät und es gibt keine In-App-Käufe. Eine Internetverbindung wird nur für Werbung und freiwillige Fehlerberichte genutzt.</div>
+<div class="info-callout" data-l="es" lang="es"><strong>En resumen:</strong> no creas ninguna cuenta, tu progreso se queda en tu dispositivo y no hay compras dentro de la app. La conexión a Internet solo se usa para los anuncios y para los informes de errores opcionales.</div>
+</section>
+<section id="sec-2">
+<h2><span class="sec-num">2</span><span data-l="tr" lang="tr">Cihazınızda Saklanan Veriler</span><span data-l="en" lang="en">Data Stored on Your Device</span><span data-l="fr" lang="fr">Données stockées sur votre appareil</span><span data-l="de" lang="de">Auf Ihrem Gerät gespeicherte Daten</span><span data-l="es" lang="es">Datos guardados en tu dispositivo</span></h2>
+<p data-l="tr" lang="tr">Uygulama; adınız, telefon numaranız, e-posta adresiniz, kesin konumunuz, rehberiniz, fotoğraflarınız veya ödeme bilgileriniz gibi verilere <strong>erişmez ve bunları toplamaz</strong>. Aşağıdaki oyun verileri yalnızca cihazınızın yerel depolama alanında tutulur ve Geliştirici'ye gönderilmez:</p>
+<p data-l="en" lang="en">The App <strong>does not access or collect</strong> data such as your name, phone number, email address, precise location, contacts, photos or payment details. The following game data is kept only in your device's local storage and is not sent to the Developer:</p>
+<p data-l="fr" lang="fr">L'Application <strong>n'accède pas et ne collecte pas</strong> de données telles que votre nom, numéro de téléphone, adresse e-mail, localisation précise, contacts, photos ou informations de paiement. Les données de jeu suivantes sont conservées uniquement dans le stockage local de votre appareil et ne sont pas envoyées au Développeur :</p>
+<p data-l="de" lang="de">Die App <strong>greift nicht auf Daten zu und erhebt keine Daten</strong> wie Ihren Namen, Ihre Telefonnummer, E-Mail-Adresse, genaue Standortdaten, Kontakte, Fotos oder Zahlungsinformationen. Die folgenden Spieldaten werden ausschließlich lokal auf Ihrem Gerät gespeichert und nicht an den Entwickler übermittelt:</p>
+<p data-l="es" lang="es">La Aplicación <strong>no accede ni recopila</strong> datos como tu nombre, número de teléfono, correo electrónico, ubicación precisa, contactos, fotos o datos de pago. Los siguientes datos de juego se guardan únicamente en el almacenamiento local de tu dispositivo y no se envían al Desarrollador:</p>
+<ul>
+<li data-l="tr" lang="tr"><strong>Oyun ilerlemesi:</strong> oyun içi kasa, gün sayacı, envanter, vitrin, eğitimler, esnaf defteri ve itibar puanı.</li>
+<li data-l="en" lang="en"><strong>Game progress:</strong> in-game cash, day counter, inventory, display window, trainings, ledger and reputation score.</li>
+<li data-l="fr" lang="fr"><strong>Progression :</strong> caisse virtuelle, compteur de jours, inventaire, vitrine, formations, registre et score de réputation.</li>
+<li data-l="de" lang="de"><strong>Spielfortschritt:</strong> virtuelle Kasse, Tageszähler, Inventar, Schaufenster, Schulungen, Geschäftsbuch und Ruf-Punkte.</li>
+<li data-l="es" lang="es"><strong>Progreso del juego:</strong> caja virtual, contador de días, inventario, escaparate, formaciones, libro de cuentas y reputación.</li>
+<li data-l="tr" lang="tr"><strong>Dükkân adı:</strong> oyunun başında kendi belirlediğiniz dükkân adı.</li>
+<li data-l="en" lang="en"><strong>Shop name:</strong> the shop name you choose at the start of the game.</li>
+<li data-l="fr" lang="fr"><strong>Nom de la boutique :</strong> le nom que vous choisissez au début de la partie.</li>
+<li data-l="de" lang="de"><strong>Ladenname:</strong> der Name, den Sie zu Spielbeginn für Ihren Laden wählen.</li>
+<li data-l="es" lang="es"><strong>Nombre de la tienda:</strong> el nombre que eliges al empezar la partida.</li>
+<li data-l="tr" lang="tr"><strong>Tercihler:</strong> dil ve ses efekti ayarları.</li>
+<li data-l="en" lang="en"><strong>Preferences:</strong> language and sound effect settings.</li>
+<li data-l="fr" lang="fr"><strong>Préférences :</strong> langue et effets sonores.</li>
+<li data-l="de" lang="de"><strong>Einstellungen:</strong> Sprache und Soundeffekte.</li>
+<li data-l="es" lang="es"><strong>Preferencias:</strong> idioma y efectos de sonido.</li>
+<li data-l="tr" lang="tr"><strong>Hesap gerekmez:</strong> üyelik, şifre veya sosyal medya girişi istenmez.</li>
+<li data-l="en" lang="en"><strong>No account:</strong> no registration, password or social media sign-in is required.</li>
+<li data-l="fr" lang="fr"><strong>Aucun compte :</strong> ni inscription, ni mot de passe, ni connexion via un réseau social.</li>
+<li data-l="de" lang="de"><strong>Kein Konto:</strong> keine Registrierung, kein Passwort und keine Anmeldung über soziale Netzwerke.</li>
+<li data-l="es" lang="es"><strong>Sin cuenta:</strong> no se pide registro, contraseña ni inicio de sesión con redes sociales.</li>
+<li data-l="tr" lang="tr"><strong>Gerçek para yok:</strong> oyundaki para, banka kredisi ve borsa tamamen sanaldır. Uygulama içi satın alma bulunmaz ve hiçbir ödeme bilgisi istenmez.</li>
+<li data-l="en" lang="en"><strong>No real money:</strong> in-game money, bank loans and the stock market are entirely virtual. There are no in-app purchases and no payment details are ever requested.</li>
+<li data-l="fr" lang="fr"><strong>Aucun argent réel :</strong> l'argent, les crédits bancaires et la bourse du jeu sont entièrement virtuels. Il n'y a aucun achat intégré et aucune information de paiement n'est demandée.</li>
+<li data-l="de" lang="de"><strong>Kein echtes Geld:</strong> Spielgeld, Bankkredite und Börse sind vollständig virtuell. Es gibt keine In-App-Käufe und es werden keine Zahlungsdaten abgefragt.</li>
+<li data-l="es" lang="es"><strong>Sin dinero real:</strong> el dinero, los préstamos bancarios y la bolsa del juego son totalmente virtuales. No hay compras dentro de la app ni se solicitan datos de pago.</li>
+</ul>
+</section>
+<section id="sec-3">
+<h2><span class="sec-num">3</span><span data-l="tr" lang="tr">Hata Bildir Formu</span><span data-l="en" lang="en">Bug Report Form</span><span data-l="fr" lang="fr">Formulaire de signalement de bug</span><span data-l="de" lang="de">Fehlerbericht-Formular</span><span data-l="es" lang="es">Formulario de informe de errores</span></h2>
+<p data-l="tr" lang="tr">Yalnızca <strong>Ayarlar &gt; Hata Bildir</strong> bölümünden kendi isteğinizle bir bildirim gönderdiğinizde, aşağıdaki bilgiler Google Forms (Google LLC) hizmeti aracılığıyla Geliştirici'ye iletilir:</p>
+<p data-l="en" lang="en">Only when you choose to send a report from <strong>Settings &gt; Report a Bug</strong>, the following information is transmitted to the Developer through Google Forms (Google LLC):</p>
+<p data-l="fr" lang="fr">Uniquement lorsque vous choisissez d'envoyer un signalement depuis <strong>Réglages &gt; Signaler un bug</strong>, les informations suivantes sont transmises au Développeur via Google Forms (Google LLC) :</p>
+<p data-l="de" lang="de">Nur wenn Sie freiwillig einen Bericht über <strong>Einstellungen &gt; Fehler melden</strong> senden, werden folgende Informationen über Google Forms (Google LLC) an den Entwickler übermittelt:</p>
+<p data-l="es" lang="es">Solo cuando decides enviar un informe desde <strong>Ajustes &gt; Informar de un error</strong>, se transmite al Desarrollador la siguiente información mediante Google Forms (Google LLC):</p>
+<ul>
+<li data-l="tr" lang="tr">Yazdığınız konu başlığı ve açıklama metni.</li>
+<li data-l="en" lang="en">The subject and description you type.</li>
+<li data-l="fr" lang="fr">L'objet et la description que vous saisissez.</li>
+<li data-l="de" lang="de">Der Betreff und die Beschreibung, die Sie eingeben.</li>
+<li data-l="es" lang="es">El asunto y la descripción que escribas.</li>
+<li data-l="tr" lang="tr">Hatanın tespiti için teknik bağlam: uygulama sürümü, platform (iOS), oyun günü, oyun içi kasa bakiyesi, itibar puanı ve dükkân adı.</li>
+<li data-l="en" lang="en">Technical context to reproduce the issue: app version, platform (iOS), game day, in-game cash balance, reputation score and shop name.</li>
+<li data-l="fr" lang="fr">Le contexte technique nécessaire pour reproduire le problème : version de l'application, plateforme (iOS), jour de jeu, solde de la caisse virtuelle, réputation et nom de la boutique.</li>
+<li data-l="de" lang="de">Technischer Kontext zur Nachvollziehung: App-Version, Plattform (iOS), Spieltag, virtueller Kassenstand, Ruf-Punkte und Ladenname.</li>
+<li data-l="es" lang="es">Contexto técnico para reproducir el problema: versión de la app, plataforma (iOS), día de juego, saldo de la caja virtual, reputación y nombre de la tienda.</li>
+</ul>
+<p data-l="tr" lang="tr">Bu bilgiler yalnızca hataları incelemek ve oyunu iyileştirmek için kullanılır; reklam amacıyla kullanılmaz ve üçüncü kişilere satılmaz. Bildirimler, sorunun incelenmesi için gereken süre boyunca saklanır. Lütfen açıklama alanına adınız, e-posta adresiniz, şifreniz veya kimlik bilgileriniz gibi kişisel veriler yazmayın.</p>
+<p data-l="en" lang="en">This information is used solely to investigate bugs and improve the game; it is never used for advertising and never sold to third parties. Reports are kept only as long as needed to investigate the issue. Please do not include personal data such as your name, email, passwords or ID details in the description.</p>
+<p data-l="fr" lang="fr">Ces informations servent uniquement à analyser les bugs et à améliorer le jeu ; elles ne sont jamais utilisées à des fins publicitaires ni vendues à des tiers. Les signalements sont conservés le temps nécessaire à l'analyse du problème. Merci de ne pas indiquer de données personnelles (nom, e-mail, mot de passe, pièce d'identité) dans la description.</p>
+<p data-l="de" lang="de">Diese Informationen werden ausschließlich zur Fehleranalyse und zur Verbesserung des Spiels verwendet, niemals für Werbung genutzt und nicht an Dritte verkauft. Berichte werden nur so lange aufbewahrt, wie es für die Prüfung des Problems erforderlich ist. Bitte geben Sie in der Beschreibung keine personenbezogenen Daten wie Namen, E-Mail-Adresse, Passwörter oder Ausweisdaten an.</p>
+<p data-l="es" lang="es">Esta información se utiliza únicamente para investigar errores y mejorar el juego; nunca se usa con fines publicitarios ni se vende a terceros. Los informes se conservan solo el tiempo necesario para analizar el problema. Por favor, no incluyas datos personales como tu nombre, correo electrónico, contraseñas o documentos de identidad en la descripción.</p>
+</section>
+<section id="sec-4">
+<h2><span class="sec-num">4</span><span data-l="tr" lang="tr">Reklamlar ve Üçüncü Taraflar (Google AdMob)</span><span data-l="en" lang="en">Advertising and Third Parties (Google AdMob)</span><span data-l="fr" lang="fr">Publicité et tiers (Google AdMob)</span><span data-l="de" lang="de">Werbung und Drittanbieter (Google AdMob)</span><span data-l="es" lang="es">Publicidad y terceros (Google AdMob)</span></h2>
+<p data-l="tr" lang="tr">Uygulama ücretsiz sunulabilmek için <strong>Google AdMob</strong> reklamlarını kullanır: isteğe bağlı ödüllü reklamlar ve belirli oyun günlerinde gösterilen geçiş reklamları. Reklamların sunulması, sıklık sınırlaması, kötüye kullanımın önlenmesi ve performans ölçümü için Google aşağıdaki verileri işleyebilir:</p>
+<p data-l="en" lang="en">To stay free, the App uses <strong>Google AdMob</strong> ads: optional rewarded ads and interstitial ads shown on certain in-game days. To deliver ads, limit their frequency, prevent fraud and measure performance, Google may process the following data:</p>
+<p data-l="fr" lang="fr">Pour rester gratuite, l'Application utilise les publicités <strong>Google AdMob</strong> : des publicités avec récompense facultatives et des interstitiels affichés certains jours de jeu. Pour diffuser les annonces, limiter leur fréquence, prévenir la fraude et mesurer les performances, Google peut traiter les données suivantes :</p>
+<p data-l="de" lang="de">Damit die App kostenlos bleibt, nutzt sie Anzeigen von <strong>Google AdMob</strong>: freiwillige Anzeigen mit Belohnung sowie Interstitials an bestimmten Spieltagen. Für Auslieferung, Frequenzbegrenzung, Betrugsprävention und Leistungsmessung kann Google folgende Daten verarbeiten:</p>
+<p data-l="es" lang="es">Para seguir siendo gratuita, la Aplicación utiliza anuncios de <strong>Google AdMob</strong>: anuncios con recompensa opcionales e intersticiales que aparecen en ciertos días de juego. Para mostrar anuncios, limitar su frecuencia, prevenir el fraude y medir el rendimiento, Google puede tratar los siguientes datos:</p>
+<ul>
+<li data-l="tr" lang="tr"><strong>Cihaz tanımlayıcıları:</strong> reklam tanımlayıcısı (IDFA, yalnızca izin verirseniz) ve uygulamaya özgü satıcı tanımlayıcısı (IDFV).</li>
+<li data-l="en" lang="en"><strong>Device identifiers:</strong> the advertising identifier (IDFA, only if you allow it) and the vendor identifier (IDFV).</li>
+<li data-l="fr" lang="fr"><strong>Identifiants de l'appareil :</strong> l'identifiant publicitaire (IDFA, uniquement avec votre accord) et l'identifiant fournisseur (IDFV).</li>
+<li data-l="de" lang="de"><strong>Gerätekennungen:</strong> die Werbe-ID (IDFA, nur mit Ihrer Erlaubnis) und die Anbieter-ID (IDFV).</li>
+<li data-l="es" lang="es"><strong>Identificadores del dispositivo:</strong> el identificador de publicidad (IDFA, solo si lo permites) y el identificador del proveedor (IDFV).</li>
+<li data-l="tr" lang="tr"><strong>Reklam etkileşimleri:</strong> reklam gösterimleri, tıklamalar ve izleme süreleri.</li>
+<li data-l="en" lang="en"><strong>Ad interactions:</strong> ad impressions, clicks and viewing time.</li>
+<li data-l="fr" lang="fr"><strong>Interactions publicitaires :</strong> impressions, clics et durée de visionnage.</li>
+<li data-l="de" lang="de"><strong>Anzeigeninteraktionen:</strong> Impressionen, Klicks und Wiedergabedauer.</li>
+<li data-l="es" lang="es"><strong>Interacciones con anuncios:</strong> impresiones, clics y tiempo de visualización.</li>
+<li data-l="tr" lang="tr"><strong>Tanılama:</strong> reklam altyapısına ait çökme ve performans kayıtları.</li>
+<li data-l="en" lang="en"><strong>Diagnostics:</strong> crash and performance logs of the advertising SDK.</li>
+<li data-l="fr" lang="fr"><strong>Diagnostics :</strong> journaux de plantage et de performance du SDK publicitaire.</li>
+<li data-l="de" lang="de"><strong>Diagnose:</strong> Absturz- und Leistungsprotokolle des Werbe-SDK.</li>
+<li data-l="es" lang="es"><strong>Diagnóstico:</strong> registros de fallos y rendimiento del SDK publicitario.</li>
+<li data-l="tr" lang="tr"><strong>Cihaz ve ağ bilgileri:</strong> cihaz modeli, işletim sistemi sürümü, dil ve IP adresinden türetilen yaklaşık ülke/bölge.</li>
+<li data-l="en" lang="en"><strong>Device and network info:</strong> device model, OS version, language and approximate country/region derived from the IP address.</li>
+<li data-l="fr" lang="fr"><strong>Informations sur l'appareil et le réseau :</strong> modèle, version du système, langue et pays/région approximatifs déduits de l'adresse IP.</li>
+<li data-l="de" lang="de"><strong>Geräte- und Netzwerkdaten:</strong> Gerätemodell, Betriebssystemversion, Sprache und ungefähres Land bzw. Region auf Basis der IP-Adresse.</li>
+<li data-l="es" lang="es"><strong>Datos del dispositivo y de red:</strong> modelo, versión del sistema, idioma y país/región aproximados derivados de la dirección IP.</li>
+</ul>
+<div class="info-callout" data-l="tr" lang="tr"><strong>Apple Uygulama İzleme Şeffaflığı (ATT):</strong> Reklam tanımlayıcınıza yalnızca Apple'ın izin penceresinde açıkça onay verirseniz erişilir. İzin vermezseniz kişiselleştirilmemiş reklamlar gösterilir ve oyunun hiçbir özelliği kısıtlanmaz. Tercihinizi istediğiniz zaman <strong>Ayarlar &gt; Gizlilik ve Güvenlik &gt; İzleme</strong> bölümünden değiştirebilirsiniz.</div>
+<div class="info-callout" data-l="en" lang="en"><strong>Apple App Tracking Transparency (ATT):</strong> your advertising identifier is accessed only if you explicitly allow it in Apple's permission prompt. If you decline, non-personalized ads are shown and no game feature is restricted. You can change your choice at any time in <strong>Settings &gt; Privacy &amp; Security &gt; Tracking</strong>.</div>
+<div class="info-callout" data-l="fr" lang="fr"><strong>Transparence du suivi des apps (ATT) d'Apple :</strong> l'identifiant publicitaire n'est utilisé que si vous l'autorisez explicitement dans la fenêtre d'Apple. Si vous refusez, des publicités non personnalisées sont affichées et aucune fonctionnalité du jeu n'est limitée. Vous pouvez modifier ce choix à tout moment dans <strong>Réglages &gt; Confidentialité et sécurité &gt; Suivi</strong>.</div>
+<div class="info-callout" data-l="de" lang="de"><strong>App-Tracking-Transparenz (ATT) von Apple:</strong> Auf Ihre Werbe-ID wird nur zugegriffen, wenn Sie dies im Apple-Dialog ausdrücklich erlauben. Lehnen Sie ab, werden nicht personalisierte Anzeigen gezeigt und keine Spielfunktion wird eingeschränkt. Sie können Ihre Wahl jederzeit unter <strong>Einstellungen &gt; Datenschutz &amp; Sicherheit &gt; Tracking</strong> ändern.</div>
+<div class="info-callout" data-l="es" lang="es"><strong>Transparencia de seguimiento de apps (ATT) de Apple:</strong> solo se accede a tu identificador de publicidad si lo permites expresamente en el aviso de Apple. Si lo rechazas, se muestran anuncios no personalizados y no se limita ninguna función del juego. Puedes cambiar tu elección en cualquier momento en <strong>Ajustes &gt; Privacidad y seguridad &gt; Rastreo</strong>.</div>
+<p data-l="tr" lang="tr">Ayrıntılar için: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Gizlilik Politikası</a> · <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer">Google, iş ortaklarının uygulamalarından gelen bilgileri nasıl kullanır?</a></p>
+<p data-l="en" lang="en">Learn more: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a> · <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer">How Google uses information from sites or apps that use its services</a></p>
+<p data-l="fr" lang="fr">En savoir plus : <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Règles de confidentialité de Google</a> · <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer">Comment Google utilise les informations des sites ou applications partenaires</a></p>
+<p data-l="de" lang="de">Mehr erfahren: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Datenschutzerklärung von Google</a> · <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer">Wie Google Daten von Websites oder Apps von Partnern verwendet</a></p>
+<p data-l="es" lang="es">Más información: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Política de privacidad de Google</a> · <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer">Cómo utiliza Google la información de sitios o aplicaciones de socios</a></p>
+</section>
+<section id="sec-5">
+<h2><span class="sec-num">5</span><span data-l="tr" lang="tr">Avrupa Ekonomik Alanı, Birleşik Krallık ve İsviçre</span><span data-l="en" lang="en">European Economic Area, United Kingdom and Switzerland</span><span data-l="fr" lang="fr">Espace économique européen, Royaume-Uni et Suisse</span><span data-l="de" lang="de">Europäischer Wirtschaftsraum, Vereinigtes Königreich und Schweiz</span><span data-l="es" lang="es">Espacio Económico Europeo, Reino Unido y Suiza</span></h2>
+<p data-l="tr" lang="tr">Bu bölgelerdeki kullanıcılara, yasal olarak gerekli olduğunda reklam verilerinin işlenmesi için Google'ın onay formu gösterilir. Onay vermeyi reddedebilir veya verdiğiniz onayı daha sonra uygulama içindeki gizlilik seçeneklerinden değiştirebilirsiniz. Onay vermediğinizde sınırlı ya da kişiselleştirilmemiş reklamlar gösterilir ve oyunun tüm özellikleri kullanılmaya devam eder.</p>
+<p data-l="en" lang="en">Where legally required, users in these regions are shown Google's consent form for the processing of advertising data. You may refuse consent, or change your choice later from the privacy options inside the App. If you do not consent, limited or non-personalized ads are shown and every game feature remains available.</p>
+<p data-l="fr" lang="fr">Lorsque la loi l'exige, les utilisateurs de ces régions voient le formulaire de consentement de Google relatif au traitement des données publicitaires. Vous pouvez refuser ou modifier votre choix plus tard depuis les options de confidentialité de l'Application. Sans consentement, des publicités limitées ou non personnalisées sont affichées et toutes les fonctionnalités du jeu restent disponibles.</p>
+<p data-l="de" lang="de">Soweit gesetzlich vorgeschrieben, wird Nutzern in diesen Regionen das Einwilligungsformular von Google zur Verarbeitung von Werbedaten angezeigt. Sie können die Einwilligung verweigern oder Ihre Wahl später über die Datenschutzoptionen in der App ändern. Ohne Einwilligung werden eingeschränkte oder nicht personalisierte Anzeigen gezeigt, und alle Spielfunktionen bleiben verfügbar.</p>
+<p data-l="es" lang="es">Cuando la ley lo exige, a los usuarios de estas regiones se les muestra el formulario de consentimiento de Google para el tratamiento de datos publicitarios. Puedes rechazarlo o cambiar tu elección más tarde desde las opciones de privacidad de la Aplicación. Si no das tu consentimiento, se muestran anuncios limitados o no personalizados y todas las funciones del juego siguen disponibles.</p>
+</section>
+<section id="sec-6">
+<h2><span class="sec-num">6</span><span data-l="tr" lang="tr">İnternet Bağlantısı</span><span data-l="en" lang="en">Internet Connection</span><span data-l="fr" lang="fr">Connexion Internet</span><span data-l="de" lang="de">Internetverbindung</span><span data-l="es" lang="es">Conexión a Internet</span></h2>
+<p data-l="tr" lang="tr">Oyun internet bağlantısı olmadan da oynanabilir. Bağlantı yalnızca reklamların yüklenip gösterilmesi ve isteğe bağlı Hata Bildir formunun gönderilmesi için kullanılır. Uygulama, bunların dışında hiçbir sunucuya oyun verisi göndermez.</p>
+<p data-l="en" lang="en">The game can be played without an internet connection. A connection is used only to load and display ads and to send the optional bug report form. Apart from this, the App does not send game data to any server.</p>
+<p data-l="fr" lang="fr">Le jeu peut être joué sans connexion Internet. La connexion sert uniquement à charger et afficher les publicités et à envoyer le formulaire facultatif de signalement de bug. En dehors de cela, l'Application n'envoie aucune donnée de jeu à un serveur.</p>
+<p data-l="de" lang="de">Das Spiel kann ohne Internetverbindung gespielt werden. Eine Verbindung wird nur zum Laden und Anzeigen von Werbung sowie zum Senden des freiwilligen Fehlerberichts genutzt. Darüber hinaus übermittelt die App keine Spieldaten an Server.</p>
+<p data-l="es" lang="es">El juego se puede jugar sin conexión a Internet. La conexión solo se usa para cargar y mostrar anuncios y para enviar el formulario opcional de informe de errores. Aparte de esto, la Aplicación no envía datos de juego a ningún servidor.</p>
+</section>
+<section id="sec-7">
+<h2><span class="sec-num">7</span><span data-l="tr" lang="tr">Haklarınız ve Verilerin Silinmesi</span><span data-l="en" lang="en">Your Rights and Data Deletion</span><span data-l="fr" lang="fr">Vos droits et suppression des données</span><span data-l="de" lang="de">Ihre Rechte und Datenlöschung</span><span data-l="es" lang="es">Tus derechos y eliminación de datos</span></h2>
+<ul>
+<li data-l="tr" lang="tr"><strong>Oyun verilerini silme:</strong> <strong>Ayarlar &gt; Oyunu Sıfırla</strong> seçeneğiyle veya uygulamayı cihazınızdan kaldırarak tüm yerel oyun verilerini kalıcı olarak silebilirsiniz.</li>
+<li data-l="en" lang="en"><strong>Delete game data:</strong> you can permanently delete all local game data with <strong>Settings &gt; Reset Game</strong> or by uninstalling the App.</li>
+<li data-l="fr" lang="fr"><strong>Supprimer les données de jeu :</strong> vous pouvez effacer définitivement toutes les données locales via <strong>Réglages &gt; Réinitialiser le jeu</strong> ou en désinstallant l'Application.</li>
+<li data-l="de" lang="de"><strong>Spieldaten löschen:</strong> Über <strong>Einstellungen &gt; Spiel zurücksetzen</strong> oder durch Deinstallation der App löschen Sie alle lokalen Spieldaten dauerhaft.</li>
+<li data-l="es" lang="es"><strong>Borrar los datos del juego:</strong> puedes eliminar de forma permanente todos los datos locales con <strong>Ajustes &gt; Reiniciar juego</strong> o desinstalando la Aplicación.</li>
+<li data-l="tr" lang="tr"><strong>Reklam tercihleri:</strong> izleme iznini geri çekebilir ve reklam tanımlayıcınızı cihaz ayarlarından yönetebilirsiniz.</li>
+<li data-l="en" lang="en"><strong>Ad preferences:</strong> you can withdraw tracking permission and manage your advertising identifier in your device settings.</li>
+<li data-l="fr" lang="fr"><strong>Préférences publicitaires :</strong> vous pouvez retirer l'autorisation de suivi et gérer votre identifiant publicitaire dans les réglages de l'appareil.</li>
+<li data-l="de" lang="de"><strong>Werbeeinstellungen:</strong> Sie können die Tracking-Erlaubnis widerrufen und Ihre Werbe-ID in den Geräteeinstellungen verwalten.</li>
+<li data-l="es" lang="es"><strong>Preferencias de anuncios:</strong> puedes retirar el permiso de rastreo y gestionar tu identificador de publicidad en los ajustes del dispositivo.</li>
+<li data-l="tr" lang="tr"><strong>Hata bildirimleri:</strong> gönderdiğiniz bir bildirimin silinmesini istiyorsanız, Hata Bildir formu üzerinden bildirimin konu başlığını ve yaklaşık gönderim tarihini belirterek talepte bulunabilirsiniz.</li>
+<li data-l="en" lang="en"><strong>Bug reports:</strong> to have a report you sent deleted, submit a request through the bug report form stating its subject and approximate date.</li>
+<li data-l="fr" lang="fr"><strong>Signalements :</strong> pour faire supprimer un signalement envoyé, faites-en la demande via le formulaire en précisant son objet et sa date approximative.</li>
+<li data-l="de" lang="de"><strong>Fehlerberichte:</strong> Um einen gesendeten Bericht löschen zu lassen, stellen Sie über das Formular eine Anfrage mit Betreff und ungefährem Datum.</li>
+<li data-l="es" lang="es"><strong>Informes de errores:</strong> para que se elimine un informe enviado, solicítalo a través del formulario indicando su asunto y la fecha aproximada.</li>
+</ul>
+<p data-l="tr" lang="tr">Bulunduğunuz ülkenin mevzuatına (örneğin KVKK veya GDPR) göre verilerinize erişme, bunların düzeltilmesini veya silinmesini isteme ve işlenmesine itiraz etme haklarına sahip olabilirsiniz. Google tarafından işlenen reklam verileri için Google'ın gizlilik araçlarını kullanabilirsiniz.</p>
+<p data-l="en" lang="en">Depending on the laws of your country (for example GDPR or Turkey's KVKK), you may have the right to access your data, request its correction or deletion, and object to its processing. For advertising data processed by Google, you can use Google's privacy tools.</p>
+<p data-l="fr" lang="fr">Selon la législation de votre pays (par exemple le RGPD), vous pouvez disposer d'un droit d'accès, de rectification, d'effacement et d'opposition. Pour les données publicitaires traitées par Google, vous pouvez utiliser les outils de confidentialité de Google.</p>
+<p data-l="de" lang="de">Je nach den Gesetzen Ihres Landes (z. B. DSGVO) haben Sie gegebenenfalls das Recht auf Auskunft, Berichtigung, Löschung und Widerspruch. Für von Google verarbeitete Werbedaten können Sie die Datenschutz-Tools von Google nutzen.</p>
+<p data-l="es" lang="es">Según la legislación de tu país (por ejemplo, el RGPD), puedes tener derecho a acceder a tus datos, solicitar su rectificación o supresión y oponerte a su tratamiento. Para los datos publicitarios tratados por Google, puedes usar las herramientas de privacidad de Google.</p>
+</section>
+<section id="sec-8">
+<h2><span class="sec-num">8</span><span data-l="tr" lang="tr">Yaş Uygunluğu ve Çocukların Gizliliği</span><span data-l="en" lang="en">Age Suitability and Children's Privacy</span><span data-l="fr" lang="fr">Âge et confidentialité des enfants</span><span data-l="de" lang="de">Altersfreigabe und Datenschutz von Kindern</span><span data-l="es" lang="es">Edad recomendada y privacidad infantil</span></h2>
+<p data-l="tr" lang="tr">Uygulama App Store'da <strong>4+</strong> yaş derecelendirmesiyle genel kitleye sunulur, ancak özel olarak çocuklara yönelik tasarlanmamıştır. Geliştirici, 13 yaşından küçük çocuklardan bilerek kişisel veri toplamaz. Uygulamada gösterilen reklamlar, genel kitleye uygun içerik derecelendirmesiyle sınırlandırılır. Ebeveynlerin, çocuklarının Hata Bildir formuna kişisel bilgi yazmamasına dikkat etmelerini öneririz.</p>
+<p data-l="en" lang="en">The App is rated <strong>4+</strong> on the App Store for a general audience, but it is not specifically designed for children. The Developer does not knowingly collect personal data from children under 13. Ads shown in the App are limited to a general-audience content rating. We recommend that parents make sure children do not enter personal information in the bug report form.</p>
+<p data-l="fr" lang="fr">L'Application est classée <strong>4+</strong> sur l'App Store pour un public général, mais elle n'est pas spécialement conçue pour les enfants. Le Développeur ne collecte pas sciemment de données personnelles d'enfants de moins de 13 ans. Les publicités affichées sont limitées à une classification adaptée au grand public. Nous recommandons aux parents de veiller à ce que les enfants ne saisissent pas d'informations personnelles dans le formulaire de signalement.</p>
+<p data-l="de" lang="de">Die App ist im App Store mit <strong>4+</strong> für ein allgemeines Publikum eingestuft, richtet sich aber nicht speziell an Kinder. Der Entwickler erhebt wissentlich keine personenbezogenen Daten von Kindern unter 13 Jahren. Angezeigte Werbung ist auf eine für alle Altersgruppen geeignete Einstufung beschränkt. Eltern sollten darauf achten, dass Kinder keine persönlichen Angaben in das Fehlerbericht-Formular eintragen.</p>
+<p data-l="es" lang="es">La Aplicación tiene la clasificación <strong>4+</strong> en la App Store para todos los públicos, pero no está diseñada específicamente para niños. El Desarrollador no recopila a sabiendas datos personales de menores de 13 años. Los anuncios mostrados se limitan a una clasificación de contenido apta para todos los públicos. Recomendamos a los padres que se aseguren de que los niños no escriban datos personales en el formulario de informe de errores.</p>
+</section>
+<section id="sec-9">
+<h2><span class="sec-num">9</span><span data-l="tr" lang="tr">Politika Güncellemeleri</span><span data-l="en" lang="en">Policy Updates</span><span data-l="fr" lang="fr">Mises à jour de la politique</span><span data-l="de" lang="de">Änderungen dieser Erklärung</span><span data-l="es" lang="es">Actualizaciones de la política</span></h2>
+<p data-l="tr" lang="tr">Bu politika; yasal düzenlemeler, App Store gereksinimleri veya uygulamaya eklenen yeni özellikler doğrultusunda güncellenebilir. Değişiklikler bu sayfada yayınlandığı anda geçerli olur ve sayfanın üst kısmındaki “Son Güncelleme” tarihi yenilenir.</p>
+<p data-l="en" lang="en">This policy may be updated to reflect legal requirements, App Store guidelines or new features. Changes take effect as soon as they are published on this page, and the “Last Updated” date at the top is revised.</p>
+<p data-l="fr" lang="fr">Cette politique peut être mise à jour en fonction des exigences légales, des règles de l'App Store ou de nouvelles fonctionnalités. Les modifications prennent effet dès leur publication sur cette page et la date de « Dernière mise à jour » est actualisée.</p>
+<p data-l="de" lang="de">Diese Erklärung kann aufgrund gesetzlicher Vorgaben, App-Store-Richtlinien oder neuer Funktionen angepasst werden. Änderungen gelten ab Veröffentlichung auf dieser Seite; das Datum „Zuletzt aktualisiert“ oben wird entsprechend angepasst.</p>
+<p data-l="es" lang="es">Esta política puede actualizarse por requisitos legales, normas de la App Store o nuevas funciones. Los cambios entran en vigor en cuanto se publican en esta página y se actualiza la fecha de «Última actualización» de la parte superior.</p>
+</section>
+<section id="sec-10">
+<h2><span class="sec-num">10</span><span data-l="tr" lang="tr">Destek ve İletişim</span><span data-l="en" lang="en">Support and Contact</span><span data-l="fr" lang="fr">Assistance et contact</span><span data-l="de" lang="de">Support und Kontakt</span><span data-l="es" lang="es">Soporte y contacto</span></h2>
+<p data-l="tr" lang="tr">Bu politika, verileriniz veya oyunla ilgili her türlü soru, talep ve geri bildiriminiz için aşağıdaki kanalları kullanabilirsiniz:</p>
+<p data-l="en" lang="en">For any question, request or feedback about this policy, your data or the game, please use the following channels:</p>
+<p data-l="fr" lang="fr">Pour toute question, demande ou remarque concernant cette politique, vos données ou le jeu, utilisez les canaux suivants :</p>
+<p data-l="de" lang="de">Bei Fragen, Anliegen oder Feedback zu dieser Erklärung, Ihren Daten oder dem Spiel nutzen Sie bitte folgende Kanäle:</p>
+<p data-l="es" lang="es">Para cualquier pregunta, solicitud o comentario sobre esta política, tus datos o el juego, utiliza los siguientes canales:</p>
+<div class="support-card">
+  <div class="support-item">
+    <div class="support-label" data-l="tr" lang="tr">Uygulama</div>
+<div class="support-label" data-l="en" lang="en">Application</div>
+<div class="support-label" data-l="fr" lang="fr">Application</div>
+<div class="support-label" data-l="de" lang="de">App</div>
+<div class="support-label" data-l="es" lang="es">Aplicación</div>
+    <strong data-l="tr" lang="tr">Telefoncu: Esnaf Simülatörü</strong>
+<strong data-l="en" lang="en">Phone Shop: Tycoon Simulator</strong>
+<strong data-l="fr" lang="fr">Mon Petit Magasin Mobile</strong>
+<strong data-l="de" lang="de">Mein Kleiner Handyladen</strong>
+<strong data-l="es" lang="es">Mi Pequeña Tienda de Móviles</strong>
+  </div>
+  <div class="support-item">
+    <div class="support-label" data-l="tr" lang="tr">Uygulama İçi Destek</div>
+<div class="support-label" data-l="en" lang="en">In-App Support</div>
+<div class="support-label" data-l="fr" lang="fr">Assistance dans l’app</div>
+<div class="support-label" data-l="de" lang="de">Support in der App</div>
+<div class="support-label" data-l="es" lang="es">Soporte en la app</div>
+    <strong data-l="tr" lang="tr">Ayarlar &gt; Hata Bildir</strong>
+<strong data-l="en" lang="en">Settings &gt; Report a Bug</strong>
+<strong data-l="fr" lang="fr">Réglages &gt; Signaler un bug</strong>
+<strong data-l="de" lang="de">Einstellungen &gt; Fehler melden</strong>
+<strong data-l="es" lang="es">Ajustes &gt; Informar de un error</strong>
+  </div>
+  <div class="support-item">
+    <div class="support-label" data-l="tr" lang="tr">Mağaza Desteği</div>
+<div class="support-label" data-l="en" lang="en">Store Support</div>
+<div class="support-label" data-l="fr" lang="fr">Assistance App Store</div>
+<div class="support-label" data-l="de" lang="de">App-Store-Support</div>
+<div class="support-label" data-l="es" lang="es">Soporte de la tienda</div>
+    <strong data-l="tr" lang="tr">App Store sayfasındaki “Uygulama Desteği”</strong>
+<strong data-l="en" lang="en">“App Support” on the App Store page</strong>
+<strong data-l="fr" lang="fr">« Assistance » sur la page App Store</strong>
+<strong data-l="de" lang="de">„App-Support“ auf der App-Store-Seite</strong>
+<strong data-l="es" lang="es">«Soporte de la app» en la página de la App Store</strong>
+  </div>
+  <!-- E-POSTA EKLEMEK ICIN: asagidaki blogun yorum isaretlerini kaldirip adresi yaz.
+  <div class="support-item">
+    <div class="support-label">E-mail</div>
+    <strong><a href="mailto:ORNEK@ORNEK.COM">ORNEK@ORNEK.COM</a></strong>
+  </div>
+  -->
+</div>
+</section>
+
+    <footer>
+      <span data-l="tr" lang="tr">© 2026 Telefoncu: Esnaf Simülatörü. Tüm hakları saklıdır.</span><span data-l="en" lang="en">© 2026 Phone Shop: Tycoon Simulator. All rights reserved.</span><span data-l="fr" lang="fr">© 2026 Mon Petit Magasin Mobile. Tous droits réservés.</span><span data-l="de" lang="de">© 2026 Mein Kleiner Handyladen. Alle Rechte vorbehalten.</span><span data-l="es" lang="es">© 2026 Mi Pequeña Tienda de Móviles. Todos los derechos reservados.</span>
+      <span data-l="tr" lang="tr">Politika v1.1 • Uygulama 1.0.1+</span><span data-l="en" lang="en">Policy v1.1 • App 1.0.1+</span><span data-l="fr" lang="fr">Politique v1.1 • App 1.0.1+</span><span data-l="de" lang="de">Erklärung v1.1 • App 1.0.1+</span><span data-l="es" lang="es">Política v1.1 • App 1.0.1+</span>
+    </footer>
+  </main>
+</div>
+
+<script>
+(function () {
+  var SUPPORTED = ['tr', 'en', 'fr', 'de', 'es'];
+  var TITLES = {"tr": "Gizlilik Politikası • Telefoncu: Esnaf Simülatörü", "en": "Privacy Policy • Phone Shop: Tycoon Simulator", "fr": "Politique de confidentialité • Mon Petit Magasin Mobile", "de": "Datenschutzerklärung • Mein Kleiner Handyladen", "es": "Política de privacidad • Mi Pequeña Tienda de Móviles"};
+  function setLang(l) {
+    if (SUPPORTED.indexOf(l) < 0) l = 'en';
+    document.body.className = 'lang-' + l;
+    document.documentElement.lang = l;
+    document.title = TITLES[l];
+    var btns = document.querySelectorAll('.lang-btn');
+    for (var i = 0; i < btns.length; i++) {
+      btns[i].classList.toggle('active', btns[i].getAttribute('data-set') === l);
+    }
+    try {
+      var u = new URL(window.location.href);
+      u.searchParams.set('lang', l);
+      history.replaceState(null, '', u.toString());
+    } catch (e) {}
+  }
+  var btns = document.querySelectorAll('.lang-btn');
+  for (var i = 0; i < btns.length; i++) {
+    btns[i].addEventListener('click', function () { setLang(this.getAttribute('data-set')); });
+  }
+  var q = null;
+  try { q = new URLSearchParams(window.location.search).get('lang'); } catch (e) {}
+  var nav = ((navigator.languages && navigator.languages[0]) || navigator.language || 'en').slice(0, 2).toLowerCase();
+  setLang(q || (SUPPORTED.indexOf(nav) >= 0 ? nav : 'en'));
+})();
+</script>
 </body>
 </html>
